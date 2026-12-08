@@ -33,7 +33,8 @@ messages = [System_message, message]
 
 response = client.chat.completions.create(
     model=model,
-    messages=messages
+    messages=messages,
+    temperature=2
 )
 
 print("#######################################")
